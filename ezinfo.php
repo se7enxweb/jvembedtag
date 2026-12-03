@@ -10,7 +10,8 @@ class jvembedtagInfo
     {
         return array(
             'Name' => 'jvEmbedTag',
-            'Version' => '1.0.2',
+            'Version' => '1.0.3',
+            'Official status' => 'Approved',
             'Copyright' => 'Copyright © 2011-' . date( 'Y' ) . ' <a href="http://www.lolart.net">Lolart.net</a>',
             'Authors' => 'Jérôme Vieilledent',
             'License' => 'MIT'

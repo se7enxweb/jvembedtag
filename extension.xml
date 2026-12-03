@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>jvEmbedTag</name>
-        <version>1.0.2</version>
+        <version>1.0.3</version>
+        <status>approved</status>
         <copyright>Copyright © 2011-2014 Jérôme Vieilledent</copyright>
         <license>MIT</license>
     </metadata>
